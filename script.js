@@ -105,6 +105,9 @@ animateFx();
 // 2) ลำดับการเปลี่ยนฉาก (กดหน้าแรก -> นับถอยหลัง -> พลุ)
 // =========================================
 $('start-btn').addEventListener('click', () => {
+    const bgm = $('bgm');
+  bgm.volume = 0.5; // ความดัง 0.1 (เบา) ถึง 1.0 (ดังสุด)
+  bgm.play().catch(() => {});
   showScreen('screen-countdown');
   let n = 3;
   const el = $('count-num');
