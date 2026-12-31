@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- พื้นหลังพลุ (ลอยอยู่หลังทุกหน้า) -->
+  <canvas id="fx-canvas"></canvas>
+
+  <!-- ฉาก 1: หน้าแรก -->
+  <section id="screen-intro" class="screen">
+    <button id="start-btn" class="circle-btn">
+      <span class="ripple"></span>
+      <span>ดูพลุด้วยกันนะ</span>
+    </button>
+  </section>
+
+  <!-- ฉาก 2: นับถอยหลัง 3 - 2 - 1 -->
+  <section id="screen-countdown" class="screen hidden">
+    <div id="count-num">3</div>
+  </section>
+
+  <!-- ฉาก 3: Happy New Year 2027 -->
+  <section id="screen-hero" class="screen hidden">
+    <h1 class="hero-title">Happy New Year</h1>
+    <div class="hero-year">2027</div>
+    <button id="open-card-btn" class="pill-btn">เปิดการ์ดอวยพร</button>
+  </section>
+
+  <!-- ฉาก 4: มินิเกมจิ๊กซอว์ 3x3 -->
+  <section id="screen-puzzle" class="screen hidden">
+    <h2 class="puzzle-title">มีรูปซ่อนอยู่ในนี้</h2>
+    <p class="puzzle-hint">แตะชิ้นที่ 1 แล้วแตะชิ้นที่ 2 ให้สลับที่กัน</p>
+    <div id="puzzle-frame">
+      <div id="puzzle-board"></div>
+    </div>
+  </section>
+
+  <!-- ฉาก 5: การ์ดโพลารอยด์ + ข้อความพิมพ์ดีด -->
+  <section id="screen-card" class="screen hidden">
+    <div class="card-wrap">
+      <div class="polaroid">
+        <div class="tape"></div>
+        <canvas id="polaroid-canvas"></canvas>
+      </div>
+      <div class="letter-card">
+        <h3 id="letter-title"></h3>
+        <p id="letter-body"></p>
+        <p id="letter-closing"></p>
+        <div id="letter-sender"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
